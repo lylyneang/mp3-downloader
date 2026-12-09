@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark + gold style, like Neang's other apps -->
+    <color name="bg_dark">#1A0A0A</color>
+    <color name="bg_card">#2A1414</color>
+    <color name="gold">#FFD24A</color>
+    <color name="gold_dark">#C9A227</color>
+    <color name="text_light">#FFF6E0</color>
+    <color name="text_muted">#C9B8A3</color>
+    <color name="red_delete">#E57373</color>
+</resources>

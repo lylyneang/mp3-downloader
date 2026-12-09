@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">Sam MP3 Downloader</string>
+    <string name="app_subtitle">ទាញយក MP3 សម្រាប់ស្តាប់ខ្លួនឯង</string>
+
+    <!-- Link input -->
+    <string name="link_hint">បិទភ្ជាប់ Link នៅទីនេះ… (YouTube, Facebook, TikTok…)</string>
+    <string name="paste">បិទភ្ជាប់</string>
+    <string name="clipboard_empty">មិនមាន Link ក្នុង Clipboard ទេ</string>
+
+    <!-- Download -->
+    <string name="download_mp3">ទាញយក MP3</string>
+    <string name="downloading">កំពុងទាញយក…</string>
+    <string name="converting">កំពុងបម្លែងជា MP3…</string>
+    <string name="done">រួចរាល់! រកឃើញក្នុងបញ្ជីខាងក្រោម</string>
+    <string name="enter_link_first">សូមបញ្ចូល Link ជាមុនសិន</string>
+    <string name="preparing">កំពុងរៀបចំ…</string>
+    <string name="updating_ytdlp">កំពុងធ្វើបច្ចុប្បន្នភាព yt-dlp…</string>
+    <string name="ytdlp_updated">yt-dlp បានធ្វើបច្ចុប្បន្នភាពរួច</string>
+    <string name="ytdlp_update_failed">ធ្វើបច្ចុប្បន្នភាព yt-dlp មិនបានជោគជ័យ</string>
+
+    <!-- Status / errors -->
+    <string name="status_idle">រង់ចាំ Link…</string>
+    <string name="status_error_prefix">បរាជ័យ៖ </string>
+    <string name="error_no_title">មិនអាចអានចំណងជើងវីដេអូបានទេ</string>
+
+    <!-- Downloaded list -->
+    <string name="downloaded_title">បទដែលបានទាញយក</string>
+    <string name="downloaded_empty">នៅមិនទាន់មានបទណាទេ</string>
+    <string name="play">ចាក់</string>
+    <string name="pause">ផ្អាក</string>
+    <string name="delete">លុប</string>
+    <string name="deleted">បានលុបរួច</string>
+    <string name="confirm_delete">តើចង់លុបបទនេះមែនទេ?</string>
+    <string name="yes">បាទ/ចាស</string>
+    <string name="no">ទេ</string>
+
+    <!-- Footer -->
+    <string name="personal_use_note">សម្រាប់ស្តាប់ខ្លួនឯងប៉ុណ្ណោះ កុំលក់បន្ត</string>
+    <string name="update_ytdlp">ធ្វើបច្ចុប្បន្នភាព yt-dlp</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">ការទាញយក</string>
+    <string name="notif_channel_desc">បង្ហាញដំណើរការទាញយក MP3</string>
+    <string name="notif_downloading">កំពុងទាញយក MP3…</string>
+</resources>

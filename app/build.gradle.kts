@@ -13,6 +13,13 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
+
+        // arm64-v8a only: youtubedl-android ships native libs for all 4 ABIs
+        // and each ABI copy is huge. arm64-v8a covers essentially all modern
+        // phones, so a single-ABI APK is ~1/4 the size.
+        ndk {
+            abiFilters += "arm64-v8a"
+        }
     }
 
     buildTypes {

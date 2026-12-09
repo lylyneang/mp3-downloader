@@ -11,8 +11,8 @@ android {
         applicationId = "com.samneang.mp3downloader"
         minSdk = 24
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.1.1"
+        versionCode = 4
+        versionName = "1.1.2"
 
         // armeabi-v7a (32-bit): Neang's phone could not install the arm64-only
         // v1.1 APK ("problem parsing the package"). A 32-bit build installs on

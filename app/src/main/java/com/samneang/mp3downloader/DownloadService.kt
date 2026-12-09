@@ -141,8 +141,15 @@ class DownloadService : Service() {
             // Show the REAL yt-dlp error text — never hide it. This is how
             // the user (and us) can tell e.g. "video unavailable" apart from
             // a site that now needs cookies (Instagram/TikTok/Facebook).
+            // For a YouTube 429 / bot-check, put a short Khmer explanation
+            // FIRST, then the raw log below it for diagnosis.
             val msg = e.message?.takeIf { it.isNotBlank() } ?: e.toString()
-            postFinished(false, getString(R.string.status_error_prefix) + msg)
+            val shown = if (Mp3Downloader.isBotBlockError(msg)) {
+                getString(R.string.error_youtube_blocked) + "\n\n" + msg
+            } else {
+                msg
+            }
+            postFinished(false, getString(R.string.status_error_prefix) + shown)
         } finally {
             isDownloading = false
             stopForeground(STOP_FOREGROUND_REMOVE)

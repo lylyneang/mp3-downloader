@@ -24,6 +24,7 @@
     <string name="status_idle">រង់ចាំ Link…</string>
     <string name="status_error_prefix">បរាជ័យ៖ </string>
     <string name="error_no_title">មិនអាចអានចំណងជើងវីដេអូបានទេ</string>
+    <string name="error_youtube_blocked">YouTube បិទបណ្តោះអាសន្ន — ចុចប៊ូតុងធ្វើបច្ចុប្បន្នភាព yt-dlp រួចសាកម្តងទៀត ឬប្តូរ WiFi/រង់ចាំបន្តិច</string>
 
     <!-- Downloaded list -->
     <string name="downloaded_title">បទដែលបានទាញយក</string>

@@ -167,9 +167,12 @@ object PlayerManager {
                 )
                 setDataSource(ctx, track.uri)
                 setOnPreparedListener {
-                    durationMs = it.duration
+                    // NOTE: qualified with this@PlayerManager — inside
+                    // MediaPlayer.apply, plain `isPlaying` would resolve to
+                    // MediaPlayer's synthetic read-only `isPlaying` val.
+                    this@PlayerManager.durationMs = it.duration
                     it.start()
-                    isPlaying = true
+                    this@PlayerManager.isPlaying = true
                     startTicker()
                     PlayerService.start(ctx)
                     notifyChanged()

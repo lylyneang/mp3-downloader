@@ -51,9 +51,11 @@ object Mp3Downloader {
      * Downloads the newest yt-dlp binary (NIGHTLY channel) and replaces the
      * bundled one. Must run on a background thread (network I/O).
      * Returns the library's UpdateStatus — its name is shown to the user.
+     * Nullable: the library's updateYoutubeDL returns UpdateStatus? (null
+     * when it reports no status); callers must not assume non-null.
      */
     @Throws(Exception::class)
-    fun updateYtDlp(context: Context): YoutubeDL.UpdateStatus {
+    fun updateYtDlp(context: Context): YoutubeDL.UpdateStatus? {
         init(context)
         return YoutubeDL.getInstance()
             .updateYoutubeDL(context.applicationContext, YoutubeDL.UpdateChannel.NIGHTLY)

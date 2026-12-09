@@ -149,7 +149,9 @@ object Mp3Downloader {
         val result = mutableListOf<DownloadedTrack>()
         val projection = arrayOf(
             MediaStore.Audio.Media._ID,
-            MediaStore.Audio.Media.DISPLAY_NAME
+            MediaStore.Audio.Media.DISPLAY_NAME,
+            MediaStore.Audio.Media.DURATION,
+            MediaStore.Audio.Media.SIZE
         )
         val selection = "${MediaStore.Audio.Media.RELATIVE_PATH} = ?"
         val selectionArgs = arrayOf("$MUSIC_FOLDER/")
@@ -162,13 +164,19 @@ object Mp3Downloader {
         )?.use { cursor ->
             val idCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media._ID)
             val nameCol = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DISPLAY_NAME)
+            val durCol = cursor.getColumnIndex(MediaStore.Audio.Media.DURATION)
+            val sizeCol = cursor.getColumnIndex(MediaStore.Audio.Media.SIZE)
             while (cursor.moveToNext()) {
                 val id = cursor.getLong(idCol)
                 val name = cursor.getString(nameCol) ?: "SamMP3"
+                val duration = if (durCol >= 0) cursor.getLong(durCol) else 0L
+                val size = if (sizeCol >= 0) cursor.getLong(sizeCol) else 0L
                 val uri = Uri.withAppendedPath(
                     MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, id.toString()
                 )
-                result.add(DownloadedTrack(id, name.removeSuffix(".mp3"), uri))
+                result.add(
+                    DownloadedTrack(id, name.removeSuffix(".mp3"), uri, duration, size)
+                )
             }
         }
         return result
@@ -180,4 +188,10 @@ object Mp3Downloader {
     }
 }
 
-data class DownloadedTrack(val id: Long, val title: String, val uri: Uri)
+data class DownloadedTrack(
+    val id: Long,
+    val title: String,
+    val uri: Uri,
+    val durationMs: Long = 0,
+    val sizeBytes: Long = 0
+)

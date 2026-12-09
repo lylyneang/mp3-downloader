@@ -44,4 +44,36 @@
     <string name="notif_channel_name">ការទាញយក</string>
     <string name="notif_channel_desc">បង្ហាញដំណើរការទាញយក MP3</string>
     <string name="notif_downloading">កំពុងទាញយក MP3…</string>
+
+    <!-- Songs / speaker player (v1.1) -->
+    <string name="songs">បទចម្រៀង</string>
+    <string name="open_songs">🎵 បទចម្រៀង</string>
+    <string name="all_songs">ទាំងអស់</string>
+    <string name="playlist_kantrum">បទកន្រ្តឹម</string>
+    <string name="playlist_nyak">បទញ៉ាក់</string>
+    <string name="playlist_sentimental">សង់ទីម៉ង</string>
+    <string name="playlist_wedding">បទកំដររោង</string>
+    <string name="playlists_title">📂 បញ្ជីចាក់ទាំងអស់</string>
+    <string name="search_hint">ស្វែងរកបទ…</string>
+    <string name="play_all">▶ ចាក់ទាំងអស់</string>
+    <string name="shuffle">🔀 លាយ</string>
+    <string name="shuffle_on">🔀 លាយ៖ បើក</string>
+    <string name="shuffle_off">🔀 លាយ៖ បិទ</string>
+    <string name="repeat">🔁 ដដែលៗ</string>
+    <string name="repeat_off">🔁 ដដែលៗ៖ បិទ</string>
+    <string name="repeat_all">🔁 ដដែលៗ៖ ទាំងអស់</string>
+    <string name="repeat_one">🔁 ដដែលៗ៖ មួយបទ</string>
+    <string name="choose_playlist_title">ទុកបទនេះក្នុងបញ្ជីណា?</string>
+    <string name="save">✓ រក្សាទុក</string>
+    <string name="skip">ទុកចោល</string>
+    <string name="saved_to_playlist">បានរក្សាទុកក្នុងបញ្ជី %1$s រួច</string>
+    <string name="prev">ថយក្រោយ</string>
+    <string name="next">ទៅមុខ</string>
+    <string name="stop">ឈប់</string>
+    <string name="close">បិទ</string>
+    <string name="no_songs_in_list">ក្នុងបញ្ជីនេះនៅមិនទាន់មានបទទេ</string>
+    <string name="player_notif_channel">ការចាក់ចម្រៀង</string>
+    <string name="player_notif_desc">បង្ហាញបទកំពុងចាក់ និងប៊ូតុងបញ្ជា</string>
+    <string name="songs_count">%1$d បទ</string>
+    <string name="now_playing">កំពុងចាក់</string>
 </resources>

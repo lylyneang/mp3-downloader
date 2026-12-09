@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small gold play bar from the approved v1.1 previews: Previous /
+     Play-Pause / Next / Close + the playing song's title. It sits above
+     the song list (bottom-right on the speaker screen, bottom of the
+     download screen) and stays visible on every screen until ✕. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:background="@drawable/bg_minibar"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp">
+
+    <TextView
+        android:id="@+id/mbPrev"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_circle_dark"
+        android:gravity="center"
+        android:text="⏮"
+        android:textColor="@color/gold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/mbPlayPause"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_circle_dark"
+        android:gravity="center"
+        android:text="⏸"
+        android:textColor="@color/gold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/mbNext"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/bg_circle_dark"
+        android:gravity="center"
+        android:text="⏭"
+        android:textColor="@color/gold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/mbTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#222222"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/mbClose"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_circle_dark"
+        android:gravity="center"
+        android:text="✕"
+        android:textColor="@color/gold"
+        android:textSize="16sp" />
+
+</LinearLayout>

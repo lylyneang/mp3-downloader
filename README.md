@@ -17,6 +17,30 @@ folder, where any music player can find it. Khmer UI, dark + gold style.
 - Footer note: សម្រាប់ស្តាប់ខ្លួនឯងប៉ុណ្ណោះ កុំលក់បន្ត
   (for personal listening only, do not resell)
 
+## Features (V1.1 — speaker playback)
+
+UI matches the approved previews (`mp3-downloader-ui-preview.html`):
+dark `#141414` + gold `#FFD24A`, Khmer text.
+
+- **Songs screen** ("🎵 បទចម្រៀង" button): all downloaded songs
+  (MediaStore scan of Music/SamMP3) with search, playlist filter chips,
+  duration + size on every row.
+- **4 named playlists**: បទកន្រ្តឹម / បទញ៉ាក់ / សង់ទីម៉ង / បទកំដររោង.
+  Every song belongs to one list. After a download finishes, the app ASKS
+  which list to save the song in.
+- **Speaker screen** (landscape, locked): split in two with a WHITE line
+  down the middle. LEFT shows all playlists — tap one, its songs show on
+  the RIGHT. Switching playlists never changes what is playing; only
+  tapping a DIFFERENT song does.
+- **Full player**: play/pause, next/previous, seek bar, Play All, shuffle,
+  repeat (off / all / one).
+- **Background playback**: a foreground `PlayerService` with a media
+  notification (Previous / Play-Pause / Next / Stop), so music keeps
+  playing through the Bluetooth speaker when the phone is locked.
+- **Persistent mini-player bar**: the small gold bar (Previous / Play-Pause
+  / Next / Close + song title) sits above the song list and stays visible
+  on EVERY screen until the user closes it (✕ stops playback).
+
 ## How it works
 
 - Engine: [youtubedl-android 0.18.1](https://github.com/yausername/youtubedl-android)

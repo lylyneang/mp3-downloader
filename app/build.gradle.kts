@@ -11,8 +11,8 @@ android {
         applicationId = "com.samneang.mp3downloader"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
 
         // arm64-v8a only: youtubedl-android ships native libs for all 4 ABIs
         // and each ABI copy is huge. arm64-v8a covers essentially all modern

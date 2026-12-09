@@ -11,14 +11,14 @@ android {
         applicationId = "com.samneang.mp3downloader"
         minSdk = 24
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.1.1"
 
-        // arm64-v8a only: youtubedl-android ships native libs for all 4 ABIs
-        // and each ABI copy is huge. arm64-v8a covers essentially all modern
-        // phones, so a single-ABI APK is ~1/4 the size.
+        // armeabi-v7a (32-bit): Neang's phone could not install the arm64-only
+        // v1.1 APK ("problem parsing the package"). A 32-bit build installs on
+        // both 32-bit and 64-bit phones, so ship this ABI instead.
         ndk {
-            abiFilters += "arm64-v8a"
+            abiFilters += "armeabi-v7a"
         }
     }
 
